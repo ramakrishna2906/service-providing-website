@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 620" width="820" height="620" role="img" aria-label="Software engineer diagnosing systems across multiple screens">
+  <defs>
+    <!-- Subtle editorial risograph stipple grain -->
+    <filter id="grain" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" seed="11" result="noise" />
+      <feColorMatrix
+        type="matrix"
+        values="0 0 0 0 1
+                0 0 0 0 0.96
+                0 0 0 0 0.9
+                0 0 0 0.14 0"
+        in="noise"
+        result="tintedNoise"
+      />
+      <feComposite operator="in" in="tintedNoise" in2="SourceGraphic" result="clippedNoise" />
+      <feBlend mode="soft-light" in="clippedNoise" in2="SourceGraphic" />
+    </filter>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#2B1459" flood-opacity="0.28" />
+    </filter>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF4E6" />
+      <stop offset="100%" stop-color="#F2E2CC" />
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59B75" />
+      <stop offset="100%" stop-color="#E67752" />
+    </linearGradient>
+    <linearGradient id="deskGrad" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#F28F68" />
+      <stop offset="100%" stop-color="#D96B48" />
+    </linearGradient>
+    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CE8C57" />
+      <stop offset="100%" stop-color="#B87443" />
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2A535C" />
+      <stop offset="100%" stop-color="#19343B" />
+    </linearGradient>
+    <linearGradient id="cactusGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B2BF78" />
+      <stop offset="100%" stop-color="#7B8E52" />
+    </linearGradient>
+  </defs>
+
+  <!-- Floating Coral Mobile Alert Card (upper left) -->
+  <g transform="translate(86 105) rotate(-5)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="92" height="162" rx="14" fill="url(#coralGrad)" filter="url(#grain)" />
+    <rect x="28" y="10" width="36" height="5" rx="2.5" fill="#1E3C42" opacity="0.65" />
+    <!-- Alert header strip -->
+    <rect x="12" y="26" width="68" height="22" rx="5" fill="#FAF4E6" opacity="0.92" />
+    <circle cx="24" cy="37" r="4.5" fill="#D9F275" />
+    <rect x="33" y="34" width="36" height="4" rx="2" fill="#23474F" opacity="0.7" />
+    <!-- Scribbled issue lines -->
+    <path d="M16 64 Q26 60 36 64 T56 64 T74 63" stroke="#1E3C42" stroke-width="3" fill="none" stroke-linecap="round" />
+    <path d="M16 78 Q28 75 40 78 T64 78" stroke="#1E3C42" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.75" />
+    <rect x="14" y="96" width="64" height="24" rx="6" fill="#FAF4E6" opacity="0.9" />
+    <rect x="20" y="105" width="44" height="4" rx="2" fill="#23474F" opacity="0.55" />
+    <rect x="14" y="128" width="64" height="20" rx="6" fill="#FAF4E6" opacity="0.88" />
+    <circle cx="26" cy="138" r="3.5" fill="#E67752" />
+    <rect x="35" y="136" width="32" height="3.5" rx="1.7" fill="#23474F" opacity="0.6" />
+  </g>
+
+  <!-- Secondary Tilted Architecture / Dashboard Window -->
+  <g transform="translate(204 82) rotate(-2)" filter="url(#softShadow)">
+    <rect x="0" y="0" width="236" height="156" rx="14" fill="url(#tealGrad)" filter="url(#grain)" />
+    <!-- Top window bar -->
+    <circle cx="20" cy="17" r="4" fill="#F28F68" />
+    <circle cx="34" cy="17" r="4" fill="#D9F275" />
+    <circle cx="48" cy="17" r="4" fill="#FAF4E6" opacity="0.6" />
+    <rect x="86" y="13" width="84" height="6" rx="3" fill="#F28F68" opacity="0.85" />
+    <!-- Dashboard internal grid -->
+    <rect x="14" y="34" width="80" height="44" rx="6" fill="#B5C17B" filter="url(#grain)" />
+    <path d="M24 52 H72 M24 62 H58" stroke="#1E3C42" stroke-width="3" stroke-linecap="round" opacity="0.7" />
+    <rect x="102" y="34" width="54" height="44" rx="6" fill="#FAF4E6" />
+    <rect x="110" y="45" width="38" height="4" rx="2" fill="#23474F" opacity="0.35" />
+    <rect x="110" y="56" width="26" height="14" rx="3" fill="#764DC4" opacity="0.3" />
+    <rect x="164" y="34" width="58" height="106" rx="6" fill="#FAF4E6" />
+    <rect x="172" y="46" width="42" height="22" rx="4" fill="#D9F275" opacity="0.85" />
+    <rect x="172" y="76" width="42" height="6" rx="3" fill="#23474F" opacity="0.25" />
+    <rect x="172" y="88" width="32" height="6" rx="3" fill="#23474F" opacity="0.2" />
+    <rect x="172" y="104" width="42" height="24" rx="4" fill="#23474F" opacity="0.16" />
+    <rect x="14" y="86" width="60" height="54" rx="6" fill="#FAF4E6" />
+    <rect x="82" y="86" width="74" height="54" rx="6" fill="#F2E2CC" />
+    <path d="M94 122 L108 106 L122 114 L142 96" stroke="#23474F" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="142" cy="96" r="4" fill="#E67752" />
+  </g>
+
+  <!-- Pinned Sticky Notes (Right of Monitor) -->
+  <g transform="translate(498 206) rotate(1)" filter="url(#softShadow)">
+    <!-- Main cream note -->
+    <rect x="0" y="0" width="96" height="122" rx="5" fill="#FAF4E6" filter="url(#grain)" />
+    <!-- Coral tape -->
+    <rect x="28" y="-12" width="40" height="22" rx="3" fill="#F28F68" opacity="0.92" />
+    <!-- Scribbled notes -->
+    <path d="M16 30 Q28 26 42 30 T78 28" stroke="#1E3C42" stroke-width="2.5" fill="none" stroke-linecap="round" />
+    <path d="M16 46 Q30 42 46 46 T74 45" stroke="#1E3C42" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.8" />
+    <path d="M16 62 Q24 59 38 62 T62 61" stroke="#1E3C42" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.7" />
+    <path d="M16 80 Q32 76 52 80 T78 78" stroke="#1E3C42" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.85" />
+    <path d="M16 96 Q28 93 48 96 T72 95" stroke="#1E3C42" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.65" />
+    <!-- Coral mini sticky overlapping right -->
+    <rect x="68" y="20" width="54" height="58" rx="4" fill="#F28F68" filter="url(#grain)" />
+    <path d="M78 36 H110 M78 48 H104 M78 60 H98" stroke="#FAF4E6" stroke-width="2.5" stroke-linecap="round" opacity="0.88" />
+  </g>
+
+  <!-- Small olive sticky note below -->
+  <g transform="translate(500 356) rotate(-3)">
+    <rect x="0" y="0" width="56" height="54" rx="4" fill="#C4CE78" filter="url(#grain)" />
+    <rect x="20" y="-8" width="16" height="16" rx="2" fill="#23474F" opacity="0.85" />
+    <path d="M11 24 H44 M11 36 H34" stroke="#1E3C42" stroke-width="2.5" stroke-linecap="round" opacity="0.75" />
+  </g>
+
+  <!-- Desk Surface & Legs -->
+  <g>
+    <polygon points="84,518 492,518 546,568 38,568" fill="url(#deskGrad)" filter="url(#grain)" />
+    <polygon points="108,568 190,568 164,616 74,616" fill="#D56C49" opacity="0.92" />
+    <polygon points="444,568 518,568 552,616 472,616" fill="#1F3E45" />
+  </g>
+
+  <!-- Main Desktop Monitor & Stand -->
+  <g transform="translate(106 254)" filter="url(#softShadow)">
+    <!-- Stand -->
+    <path d="M148 228 H222 L238 268 H132 Z" fill="#F2E2CC" filter="url(#grain)" />
+    <rect x="122" y="256" width="126" height="12" rx="6" fill="#FAF4E6" />
+    <!-- Outer monitor bezel -->
+    <rect x="0" y="0" width="372" height="238" rx="22" fill="url(#tealGrad)" filter="url(#grain)" />
+    <!-- Inner cream glowing screen -->
+    <rect x="18" y="18" width="336" height="176" rx="12" fill="url(#screenGlow)" />
+    <!-- Top window dots -->
+    <circle cx="44" cy="36" r="4.5" fill="#E67752" />
+    <circle cx="60" cy="36" r="4.5" fill="#D9F275" />
+    <circle cx="76" cy="36" r="4.5" fill="#23474F" opacity="0.45" />
+
+    <!-- Screen Content: Debugging Console & Layout Cards -->
+    <!-- Left dark terminal box -->
+    <rect x="44" y="54" width="102" height="58" rx="6" fill="#214249" />
+    <rect x="56" y="68" width="44" height="4" rx="2" fill="#D9F275" />
+    <rect x="56" y="80" width="66" height="4" rx="2" fill="#FAF4E6" opacity="0.7" />
+    <rect x="56" y="92" width="52" height="4" rx="2" fill="#F28F68" opacity="0.9" />
+
+    <!-- Coral KPI block -->
+    <rect x="44" y="122" width="102" height="52" rx="6" fill="#F29F7B" filter="url(#grain)" />
+    <rect x="56" y="138" width="50" height="5" rx="2.5" fill="#FAF4E6" />
+    <rect x="56" y="152" width="76" height="5" rx="2.5" fill="#214249" opacity="0.4" />
+
+    <!-- Middle white card stack -->
+    <rect x="158" y="54" width="84" height="58" rx="6" fill="#FFFFFF" opacity="0.95" />
+    <rect x="168" y="66" width="64" height="8" rx="3" fill="#23474F" opacity="0.16" />
+    <rect x="168" y="82" width="46" height="18" rx="4" fill="#D9F275" opacity="0.85" />
+    <rect x="158" y="122" width="84" height="52" rx="6" fill="#FFFFFF" opacity="0.95" />
+    <path d="M170 158 L184 142 L202 150 L228 134" stroke="#764DC4" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Right status rail inside monitor -->
+    <rect x="254" y="54" width="78" height="120" rx="8" fill="#1E3C42" />
+    <circle cx="293" cy="84" r="18" fill="none" stroke="#F28F68" stroke-width="6" stroke-dasharray="78 36" />
+    <circle cx="293" cy="84" r="8" fill="#D9F275" />
+    <rect x="268" y="118" width="50" height="4" rx="2" fill="#FAF4E6" opacity="0.7" />
+    <rect x="268" y="130" width="38" height="4" rx="2" fill="#FAF4E6" opacity="0.45" />
+    <rect x="268" y="146" width="50" height="16" rx="4" fill="#B5C17B" />
+
+    <!-- Big crisp cursor arrow pointing at fix -->
+    <g transform="translate(216 142) rotate(-18)">
+      <path d="M0 0 L0 36 L10 26 L18 42 L24 39 L16 23 L29 22 Z" fill="#19343B" stroke="#FAF4E6" stroke-width="2" stroke-linejoin="round" />
+    </g>
+
+    <!-- Bottom chin orange dot & speaker dots -->
+    <circle cx="186" cy="216" r="11" fill="#F28F68" />
+    <circle cx="326" cy="216" r="4" fill="#D9F275" opacity="0.9" />
+    <circle cx="340" cy="216" r="4" fill="#FAF4E6" opacity="0.6" />
+  </g>
+
+  <!-- Potted Cactus Plant (Left of Monitor) -->
+  <g transform="translate(30 398)" filter="url(#grain)">
+    <!-- Back cactus pad -->
+    <ellipse cx="42" cy="64" rx="16" ry="30" transform="rotate(-14 42 64)" fill="url(#cactusGrad)" />
+    <!-- Tall front pad -->
+    <ellipse cx="64" cy="48" rx="18" ry="38" transform="rotate(8 64 48)" fill="url(#cactusGrad)" />
+    <!-- Left arm -->
+    <ellipse cx="26" cy="78" rx="11" ry="20" transform="rotate(-32 26 78)" fill="#9EB06A" />
+    <!-- Subtle cream cactus spines -->
+    <path d="M58 26 l3 3 M68 38 l4 -1 M54 50 l3 2 M72 58 l3 2 M36 52 l3 2 M46 68 l3 1" stroke="#FAF4E6" stroke-width="1.8" stroke-linecap="round" opacity="0.85" />
+    <!-- Dark teal ceramic pot -->
+    <path d="M18 92 H86 L78 164 Q52 170 26 164 Z" fill="url(#tealGrad)" />
+    <rect x="14" y="88" width="76" height="12" rx="6" fill="#2A535C" />
+  </g>
+
+  <!-- Stylized Software Engineer (Foreground Right, 3/4 Back View) -->
+  <g filter="url(#grain)">
+    <!-- Keyboard angled on desk -->
+    <polygon points="316,580 426,568 446,588 334,606" fill="#FAF4E6" />
+    <polygon points="326,584 422,574 434,586 338,598" fill="#23474F" opacity="0.3" />
+
+    <!-- Left arm reaching to keyboard -->
+    <path d="M530 460 Q482 542 406 584 L388 572 Q458 518 492 436 Z" fill="url(#skinGrad)" />
+    <!-- Hand on keyboard -->
+    <path d="M408 580 Q384 568 370 578 Q380 594 406 592 Z" fill="url(#skinGrad)" />
+
+    <!-- Torso / Cream sleeveless top -->
+    <path d="M542 414 C570 398 634 406 664 436 L684 614 L518 614 L526 462 Z" fill="#FAF4E6" />
+    <path d="M626 426 L664 436 L690 614 L636 614 Z" fill="#F0DFCA" />
+
+    <!-- Back of arms / shoulders -->
+    <path d="M546 424 Q504 446 492 486 L532 504 Q546 472 570 452 Z" fill="url(#skinGrad)" />
+    <path d="M652 434 Q686 458 696 518 L660 526 Q652 482 632 458 Z" fill="url(#skinGrad)" />
+
+    <!-- Neck & Head (3/4 profile facing left toward monitor) -->
+    <path d="M582 378 L616 378 L614 422 L580 422 Z" fill="#B87443" />
+    <ellipse cx="598" cy="346" rx="44" ry="50" fill="url(#skinGrad)" />
+    <!-- Nose profile facing left -->
+    <path d="M557 346 L544 360 L558 365 Z" fill="#C98752" />
+    <!-- Eye & brow -->
+    <path d="M568 342 Q574 338 580 342" stroke="#1E3C42" stroke-width="2.5" fill="none" stroke-linecap="round" />
+    <circle cx="574" cy="349" r="2.6" fill="#1E3C42" />
+    <!-- Small subtle smile -->
+    <path d="M560 374 Q568 378 574 373" stroke="#7A4523" stroke-width="2" fill="none" stroke-linecap="round" />
+    <!-- Ear -->
+    <ellipse cx="606" cy="356" rx="7" ry="10" fill="#B87443" />
+    <circle cx="607" cy="366" r="3" fill="#D9F275" />
+
+    <!-- Flowing dark teal hair -->
+    <path
+      d="M556 322 C562 276 624 268 652 308 C674 338 666 382 688 416 C658 438 622 442 598 424 C612 396 606 360 598 344 C584 338 568 336 556 322 Z"
+      fill="url(#tealGrad)"
+    />
+    <!-- Stylized hair sheen lines -->
+    <path d="M588 296 Q616 286 634 314" stroke="#FAF4E6" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.45" />
+    <path d="M622 330 Q644 348 642 384" stroke="#FAF4E6" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.35" />
+    <path d="M636 314 Q656 334 654 366" stroke="#FAF4E6" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.3" />
+
+    <!-- Ergonomic Dark Teal Chair Back -->
+    <rect x="558" y="476" width="164" height="142" rx="46" fill="url(#tealGrad)" />
+    <!-- Chair back structural accent highlight -->
+    <path d="M594 492 H686" stroke="#3B6D78" stroke-width="5" stroke-linecap="round" opacity="0.55" />
+    <!-- Coral-orange chair support bar -->
+    <rect x="562" y="546" width="146" height="16" rx="8" fill="url(#coralGrad)" />
+    <rect x="650" y="554" width="20" height="66" rx="6" fill="#D56C49" />
+    <!-- Small ring detail on bar -->
+    <circle cx="574" cy="554" r="6" fill="#19343B" stroke="#FAF4E6" stroke-width="2" />
+  </g>
+</svg>
